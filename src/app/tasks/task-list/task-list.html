@@ -1,0 +1,6 @@
+<h2>Listado de Tareas</h2>
+
+<div *ngFor="let task of tasks">
+  <strong>{{ task.title }}</strong>
+  <button (click)="deleteTask(task.id)">Eliminar</button>
+</div>

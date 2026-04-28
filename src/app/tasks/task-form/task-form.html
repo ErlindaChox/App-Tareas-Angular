@@ -1,0 +1,7 @@
+<h3>Nueva Tarea</h3>
+
+<form (ngSubmit)="onSubmit()" [formGroup]="taskForm">
+  <input formControlName="title" placeholder="Título">
+  <input formControlName="description" placeholder="Descripción">
+  <button type="submit">Crear</button>
+</form>

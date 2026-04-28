@@ -1,12 +1,15 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { TaskList } from './tasks/task-list/task-list';
+import { TaskForm } from './tasks/task-form/task-form';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [TaskList, TaskForm],
+  template: `
+    <h1>Mi App de Tareas</h1>
+    <app-task-form></app-task-form>
+    <app-task-list></app-task-list>
+  `
 })
-export class App {
-  protected readonly title = signal('angular');
-}
+export class App {}
